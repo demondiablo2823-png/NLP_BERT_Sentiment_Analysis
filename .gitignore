@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+.venv/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Model checkpoints and training outputs
+bert-sentiment-imdb/
+results/
+logs/
+checkpoints/
+*.safetensors
+
+# HuggingFace cache
+~/.cache/huggingface/
+
+# OS
+.DS_Store
+Thumbs.db
